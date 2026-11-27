@@ -35,4 +35,4 @@ Ready to improve your aim? Get the latest version of the driver and installer pa
 2. Extract the contents to a folder on your system.
 3. Follow the included setup instructions to install the driver component.
 4. Launch the application, configure your preferred acceleration curve, and apply the settings.
-   
+    
